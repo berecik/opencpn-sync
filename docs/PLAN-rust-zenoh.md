@@ -454,11 +454,34 @@ Zostaje (wymaga sprzętu albo osobnej pracy):
   `systemd-analyze verify`);
 - wtyczka OpenCPN dla arm64 i integracja z menu OpenPlotter.
 
-### 8. Klient Flutter
-- aplikacja na bramce klienta: lista węzłów, mapa z kafli, nakładki,
-  sterowanie; ten sam kod na iOS, Androida i web;
-- powielanie ekranu przez osadzony strumień wybranego węzła;
-- później: rdzeń w aplikacji przez FFI.
+### 8. Klient Flutter — OTWARTY (2026-12-03)
+
+Pierwszy przyrost: `client/app`, aplikacja Flutter na iOS, Androida, macOS
+i web, klient bramki węzła. Co jest:
+- dekodowanie NMEA 0183 (RMC, GLL, GGA, HDT), AIS (typy 1–3, 18, 19, nazwy
+  z 5 i 24) i NMEA 2000 (129025, 129026, 129038, 129039) w czystym Darcie;
+- model bramki: połączenie ze wznawianiem, węzły, zestawy map, własna
+  pozycja, cele AIS, punkty, trasy, wspólny widok;
+- mapa z kafli i siatki z nakładkami; przesuwanie, szczypanie, kółko,
+  podwójne stuknięcie; z tokenem sterowania ruch mapy przestawia wspólny
+  widok, a długie przytrzymanie tworzy punkt;
+- wersja web podana przez węzeł łączy się z nim sama.
+
+Sprawdzone: 20 testów (dekodowanie, model z podstawionym węzłem, ekrany);
+wersja macOS z prawdziwym węzłem (kafle, pozycja, cel AIS, punkt, widok
+z węzła); wersje Android i iOS się budują; wersja web jest podawana przez
+bramkę.
+
+Zostaje:
+- obraz mapy z OpenCPN w kliencie: dziś klient pokazuje tylko MBTiles,
+  więc przy mapach CM93/S-57 widać samą siatkę. Pomysł: wtyczka kopiuje
+  narysowaną mapę przy rysowaniu i wysyła ją klientowi z pozycją i skalą;
+- uruchomienie na urządzeniu z Androidem i iOS, obsługa w przeglądarce;
+- wykrywanie węzłów przez DNS-SD, edycja tras;
+- przekazywanie dotyku poza ruchem mapy i tworzeniem punktu (API wtyczek
+  tego nie daje; zostaje zdalny pulpit);
+- rdzeń w aplikacji przez FFI: telefon jako pełny węzeł;
+- wtyczka dla OpenCPN na Androida (OpenCPN na iOS nie istnieje).
 
 ### 9. Synchronizacja map jako plików
 - wspólne grupy map: manifest grupy (lista plików, rozmiary, skróty) jest
