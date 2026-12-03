@@ -19,6 +19,14 @@ This repository ties the parts together; each is a repository of its own.
 The plugin pins the versions of the core and the client it is built with
 (its own submodules); the copies here follow the latest state of each part.
 
+## The daemon package
+
+`packaging/deb/build.sh` builds `opencpn-sync_<version>_<arch>.deb`: the
+daemon `opencpn-syncd` from `core/`, a systemd unit, an example configuration
+and the web client from `client/`. The service is installed but not started;
+edit `/etc/opencpn-sync/syncd.toml`, then `systemctl enable --now
+opencpn-sync`.
+
 ## Status
 
 Plugin 0.6.0 is released for macOS, the Flatpak OpenCPN and Debian / Ubuntu

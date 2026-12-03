@@ -402,10 +402,45 @@ Pi, OpenPlotter), Ubuntu 22.04, instalacja przez sam katalog (możliwa dopiero
 po przyjęciu zgłoszenia), OpenCPN 5.12 (sprawdzone tylko kompilacją z jego
 nagłówkiem).
 
-### 7. Demon i OpenPlotter
-- rdzeń jako program: SocketCAN, port szeregowy, klient Signal K;
-- pakiet .deb arm64 + usługa systemd; wtyczka OpenCPN zbudowana dla arm64;
-- wymaga sprzętu: Raspberry Pi z MacArthur HAT, MAIANA, instrument 0183.
+### 7. Demon i OpenPlotter — część bez sprzętu ZROBIONA (2026-12-03)
+
+Rdzeń 0.7.0: `opencpn-syncd` (`core/sync-daemon`), pakiet `opencpn-sync`
+(`packaging/deb`). Co jest:
+- demon konfigurowany plikiem TOML (`core/sync-daemon/syncd.example.toml`);
+- NMEA 2000 przez SocketCAN: identyfikatory, składanie i dzielenie fast
+  packet, zgłaszanie adresu (ISO address claim). Demon nadaje na szynę tylko
+  dla tunelu i dopiero po ustaleniu adresu; z `tunnel = "off"` nie nadaje nic;
+- NMEA 0183 z portów szeregowych, z serwerów TCP i z portów UDP; źródło,
+  które zawiedzie, jest otwierane ponownie;
+- tunel na każdej szynie, bramka klienta, port TCP `nmea0183_out` ze
+  wszystkimi zdaniami, które węzeł zna (własnymi i z innych węzłów);
+- demon sam przechowuje wspólne punkty i trasy, więc dostają je klienci
+  i węzły, które dołączą później;
+- dane z innych węzłów nigdy nie są nadawane na szynę instrumentów;
+- demon zna swoje szyny, więc tego, co usłyszał na szynie, nie wysyła tunelem
+  przez tę samą szynę; węzeł słyszany bezpośrednio przez szynę jest
+  oznaczany „same instruments”;
+- pakiet .deb: program, usługa systemd (nieuruchamiana przy instalacji,
+  osobny użytkownik bez uprawnień), przykładowa konfiguracja, strona web.
+
+Sprawdzone: testy rdzenia (78); laboratorium `core/tools/bus-lab.sh` na
+Linuksie x86-64 (dwa demony bez sieci na wirtualnej szynie CAN, instrument
+0183 na pty): znalazły się przez szynę na zgłoszonych adresach, pozycja
+z symulowanego GPS dotarła do obu raz, zdanie z portu szeregowego jednego
+dotarło do klienta drugiego, zmiana widoku i punkt utworzony przez klienta
+jednego pojawiły się u drugiego, oba zatrzymały się czysto; pakiet amd64
+zainstalowany w czystym Debianie 12: program startuje, czyta konfigurację,
+bramka podaje stronę; demon 0.7 zobaczył się z wtyczką 0.6 w sieci.
+
+Zostaje (wymaga sprzętu albo osobnej pracy):
+- prawdziwa szyna CAN i port szeregowy; Raspberry Pi z MacArthur HAT,
+  MAIANA, instrument 0183; konflikt adresów na żywej szynie;
+- pakiet arm64 jest budowany w CI, nie był uruchomiony na urządzeniu;
+- usługa systemd nie była uruchomiona pod systemd (plik sprawdzony
+  `systemd-analyze verify`);
+- klient Signal K (delty w obie strony). Dziś demon może czytać wyjście
+  NMEA 0183 Signal K po TCP i udostępniać mu swój port `nmea0183_out`;
+- wtyczka OpenCPN dla arm64 i integracja z menu OpenPlotter.
 
 ### 8. Klient Flutter
 - aplikacja na bramce klienta: lista węzłów, mapa z kafli, nakładki,
