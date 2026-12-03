@@ -1,0 +1,28 @@
+[Unit]
+Description=OpenCPN Sync node
+Documentation=https://github.com/berecik/opencpn-sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# The configuration holds the gateway's tokens and is readable by root only;
+# the service gets its own private copy.
+LoadCredential=syncd.toml:/etc/opencpn-sync/syncd.toml
+ExecStart=/usr/bin/opencpn-syncd --config ${CREDENTIALS_DIRECTORY}/syncd.toml
+Restart=on-failure
+RestartSec=5
+
+# An unprivileged user made for the service; its state lives in
+# /var/lib/opencpn-sync. Serial ports need the dialout group; CAN sockets
+# need nothing.
+DynamicUser=yes
+StateDirectory=opencpn-sync
+SupplementaryGroups=dialout
+CapabilityBoundingSet=
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

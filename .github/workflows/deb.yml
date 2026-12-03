@@ -1,0 +1,26 @@
+name: deb
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+jobs:
+  deb:
+    strategy:
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - run: docker build -t deb packaging/deb
+      - run: docker run --rm -u "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD":/src -w /src deb packaging/deb/build.sh
+      # The package installs, the program starts and reads its configuration.
+      - run: >
+          docker run --rm -v "$PWD/dist":/dist debian:12 sh -c
+          'dpkg -i /dist/*.deb && opencpn-syncd --version && opencpn-syncd --check'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: deb-${{ matrix.runner }}
+          path: dist/
