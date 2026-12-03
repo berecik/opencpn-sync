@@ -10,8 +10,8 @@ This repository ties the parts together; each is a repository of its own.
 |---|---|---|
 | `plugin/` | [sync_pi](https://github.com/berecik/sync_pi) | the OpenCPN plugin "Sync" |
 | `core/` | [opencpn-sync-core](https://github.com/berecik/opencpn-sync-core) | shared libraries and tools: protocol (`no_std`), node with UDP + Zenoh, virtual NMEA bus, tunnels, client gateway, C interface; Python stand-ins for instruments |
-| `client/` | [opencpn-sync-client](https://github.com/berecik/opencpn-sync-client) | client applications: the web page served by a node's gateway |
-| `firmware/` | [opencpn-sync-firmware](https://github.com/berecik/opencpn-sync-firmware) | endpoint protocol for small devices on NMEA 2000 / NMEA 0183 |
+| `client/` | [opencpn-sync-client](https://github.com/berecik/opencpn-sync-client) | client applications: the web page served by a node's gateway, a Flutter app |
+| `firmware/` | [opencpn-sync-firmware](https://github.com/berecik/opencpn-sync-firmware) | endpoint protocol and control panel for small devices on NMEA 2000 / NMEA 0183 |
 | `docs/` | | roadmap and results of each stage (in Polish) |
 
     git clone --recurse-submodules https://github.com/berecik/opencpn-sync
@@ -30,10 +30,14 @@ opencpn-sync`.
 ## Status
 
 Plugin 0.6.0 is released for macOS, the Flatpak OpenCPN and Debian / Ubuntu
-on x86-64 and submitted to the Alpha plugin catalog of OpenCPN. Everything is
-experimental: it has run between macOS and Linux hosts and on simulated
-buses, not yet on real NMEA 2000 or serial hardware, and no firmware has run
-on a microcontroller. See `docs/PLAN-rust-zenoh.md`.
+on x86-64 and submitted to the Alpha plugin catalog of OpenCPN. On `main`
+(plugin 0.7, core 0.9): the chart as OpenCPN draws it in the clients, a
+shared and an own view per instance, hardware controls, a Flutter client,
+and a build for OpenCPN on Android that runs on one tablet. Everything is
+experimental: it has run between macOS and Linux hosts, on one Android
+tablet and on simulated buses, not yet on real NMEA 2000 or serial hardware,
+and no firmware has run on a microcontroller. See `docs/PLAN-rust-zenoh.md`;
+`CLAUDE.md` is a summary of the state and the working rules.
 
 ## Licence
 

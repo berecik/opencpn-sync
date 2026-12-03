@@ -487,13 +487,33 @@ Drugi przyrost (wtyczka 0.7, rdzeń 0.9, 2026-12-03):
   Nic nie działało jeszcze na mikrokontrolerze;
 - poprawka: dołączający węzeł nie powoduje już rozesłania starego widoku.
 
+Trzeci przyrost (2026-12-03): tablet z Androidem (arm64, Android 15).
+- klient Flutter zainstalowany na tablecie pokazał mapę z OpenCPN z węzła
+  w sieci Wi-Fi;
+- wtyczka zbudowana dla OpenCPN na Androida (`plugin/ci/android-build.sh`,
+  nagłówki i biblioteka do linkowania z OCPNAndroidCommon, API 1.18 przy
+  linkowaniu, reszta znajdowana w działającym OpenCPN 5.14.2), zaimportowana
+  przez „Import plugin…” (wymaga `CatalogExpert=1`). Ładuje się, wykrywa
+  inne węzły przez UDP multicast i Zenoh, przyjmuje punkty, podąża za
+  wspólnym widokiem. Okno ustawień, obraz mapy, dwa widoki i podpisy
+  klawiszy nie były tam sprawdzane;
+- mapy i grupy map przeniesione ręcznie (adb + przepisanie ścieżek w
+  konfiguracji) – to robota etapu 9, na razie bez automatu;
+- pomiar: duża baza map spowalnia OpenCPN na tablecie wielokrotnie (107 map:
+  1,6 s CPU na sześć przesunięć; 7 364: 4,4 s; 28 730: 11,8 s), niezależnie
+  od wtyczki. Na tablecie w liście zostają tylko potrzebne katalogi;
+- OpenCPN na Androida nie da się zbudować z publicznych źródeł jako
+  aplikacji (strona Java w drzewie jest z 2015 r.).
+
 Zostaje:
 - uruchomienie na urządzeniu z Androidem i iOS, obsługa w przeglądarce;
 - wykrywanie węzłów przez DNS-SD, edycja tras;
 - przekazywanie dotyku poza ruchem mapy i tworzeniem punktu (API wtyczek
   tego nie daje; zostaje zdalny pulpit);
 - rdzeń w aplikacji przez FFI: telefon jako pełny węzeł;
-- wtyczka dla OpenCPN na Androida (OpenCPN na iOS nie istnieje).
+- wtyczka na Androidzie: sprawdzić okno ustawień, obraz mapy, dwa widoki;
+  wersja armhf; wpis w katalogu wtyczek (OpenCPN na iOS nie istnieje);
+- wersja wtyczki dla Windows.
 
 ### 9. Synchronizacja map jako plików
 - wspólne grupy map: manifest grupy (lista plików, rozmiary, skróty) jest
