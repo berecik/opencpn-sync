@@ -402,9 +402,9 @@ Pi, OpenPlotter), Ubuntu 22.04, instalacja przez sam katalog (możliwa dopiero
 po przyjęciu zgłoszenia), OpenCPN 5.12 (sprawdzone tylko kompilacją z jego
 nagłówkiem).
 
-### 7. Demon i OpenPlotter — część bez sprzętu ZROBIONA (2026-12-03)
+### 7. Demon i OpenPlotter — ZAMKNIĘTY programowo (2026-12-03); próby na sprzęcie zostają
 
-Rdzeń 0.7.0: `opencpn-syncd` (`core/sync-daemon`), pakiet `opencpn-sync`
+Rdzeń 0.7.1: `opencpn-syncd` (`core/sync-daemon`), pakiet `opencpn-sync`
 (`packaging/deb`). Co jest:
 - demon konfigurowany plikiem TOML (`core/sync-daemon/syncd.example.toml`);
 - NMEA 2000 przez SocketCAN: identyfikatory, składanie i dzielenie fast
@@ -425,7 +425,18 @@ Rdzeń 0.7.0: `opencpn-syncd` (`core/sync-daemon`), pakiet `opencpn-sync`
   bramki, więc czytelna tylko dla roota; usługa dostaje ją jako poświadczenie
   systemd), strona web.
 
-Sprawdzone: testy rdzenia (78); laboratorium `core/tools/bus-lab.sh` na
+- klient Signal K (`[signalk]`): demon czyta strumień delt serwera dla
+  innych węzłów i klientów bramki; z `write = true` wpisuje do swojego
+  serwera delty z serwerów innych węzłów, oznaczone źródłem
+  `opencpn-sync.<węzeł>`. Delty niosą nazwę własnej jednostki serwera
+  nadawcy, więc odbiorca na tej samej łodzi może je przyjąć jako dane
+  własnej jednostki (`adopt`), a flota trzyma je osobno. To, co przyszło
+  z innego węzła, nie jest udostępniane ponownie.
+
+Sprawdzone: testy rdzenia (81); dwa prawdziwe serwery Signal K w Dockerze
+(bez zabezpieczeń), jeden z danymi przykładowymi: drugi dostał jego dane
+nawigacyjne i środowiskowe jako własne, ze źródłem `opencpn-sync.a`
+(`core/tools/signalk-lab.sh`); laboratorium `core/tools/bus-lab.sh` na
 Linuksie x86-64 (dwa demony bez sieci na wirtualnej szynie CAN, instrument
 0183 na pty): znalazły się przez szynę na zgłoszonych adresach, pozycja
 z symulowanego GPS dotarła do obu raz, zdanie z portu szeregowego jednego
@@ -435,13 +446,12 @@ zainstalowany w czystym Debianie 12: program startuje, czyta konfigurację,
 bramka podaje stronę; demon 0.7 zobaczył się z wtyczką 0.6 w sieci.
 
 Zostaje (wymaga sprzętu albo osobnej pracy):
+- Signal K z włączonymi zabezpieczeniami (token) i w instalacji OpenPlotter;
 - prawdziwa szyna CAN i port szeregowy; Raspberry Pi z MacArthur HAT,
   MAIANA, instrument 0183; konflikt adresów na żywej szynie;
 - pakiet arm64 jest budowany w CI, nie był uruchomiony na urządzeniu;
 - usługa systemd nie była uruchomiona pod systemd (plik sprawdzony
   `systemd-analyze verify`);
-- klient Signal K (delty w obie strony). Dziś demon może czytać wyjście
-  NMEA 0183 Signal K po TCP i udostępniać mu swój port `nmea0183_out`;
 - wtyczka OpenCPN dla arm64 i integracja z menu OpenPlotter.
 
 ### 8. Klient Flutter
