@@ -472,10 +472,22 @@ wersja macOS z prawdziwym węzłem (kafle, pozycja, cel AIS, punkt, widok
 z węzła); wersje Android i iOS się budują; wersja web jest podawana przez
 bramkę.
 
+Drugi przyrost (wtyczka 0.7, rdzeń 0.9, 2026-12-03):
+- obraz mapy z OpenCPN w kliencie: wtyczka kopiuje narysowaną mapę i wysyła
+  ją z pozycją i skalą; klient web i Flutter kładą ją na właściwym miejscu.
+  Sprawdzone z OpenGL na macOS (CM93); ścieżka bez OpenGL nie została
+  uruchomiona w żadnym teście;
+- dwa widoki we wtyczce: wspólny i własny, przełączane ikoną, sprzętowym
+  przełącznikiem albo klawiszem; żaden nie zmienia drugiego, oba są
+  zapisywane. Sprawdzone na macOS przez skalę;
+- sterowanie sprzętowe: rozkazy urządzeń wejściowych (`FOLLOW`, `KEY`) w
+  rdzeniu, we wtyczce akcje klawiszy (`Keys`) i podpisy przy krawędzi ekranu
+  (`KeyLabels`); w firmware panel (joystick, pokrętło, klawisze,
+  przełącznik) i projekt szczelnej obudowy (`firmware/docs/control-panel.md`).
+  Nic nie działało jeszcze na mikrokontrolerze;
+- poprawka: dołączający węzeł nie powoduje już rozesłania starego widoku.
+
 Zostaje:
-- obraz mapy z OpenCPN w kliencie: dziś klient pokazuje tylko MBTiles,
-  więc przy mapach CM93/S-57 widać samą siatkę. Pomysł: wtyczka kopiuje
-  narysowaną mapę przy rysowaniu i wysyła ją klientowi z pozycją i skalą;
 - uruchomienie na urządzeniu z Androidem i iOS, obsługa w przeglądarce;
 - wykrywanie węzłów przez DNS-SD, edycja tras;
 - przekazywanie dotyku poza ruchem mapy i tworzeniem punktu (API wtyczek
