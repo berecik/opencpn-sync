@@ -421,7 +421,9 @@ Rdzeń 0.7.0: `opencpn-syncd` (`core/sync-daemon`), pakiet `opencpn-sync`
   przez tę samą szynę; węzeł słyszany bezpośrednio przez szynę jest
   oznaczany „same instruments”;
 - pakiet .deb: program, usługa systemd (nieuruchamiana przy instalacji,
-  osobny użytkownik bez uprawnień), przykładowa konfiguracja, strona web.
+  osobny użytkownik bez uprawnień), przykładowa konfiguracja (z tokenami
+  bramki, więc czytelna tylko dla roota; usługa dostaje ją jako poświadczenie
+  systemd), strona web.
 
 Sprawdzone: testy rdzenia (78); laboratorium `core/tools/bus-lab.sh` na
 Linuksie x86-64 (dwa demony bez sieci na wirtualnej szynie CAN, instrument

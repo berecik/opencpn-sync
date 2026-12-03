@@ -21,7 +21,9 @@ cargo build --release -p sync-daemon --manifest-path core/Cargo.toml --target-di
 rm -rf "$stage"
 install -D -m 755 build/deb/target/release/opencpn-syncd "$stage/usr/bin/opencpn-syncd"
 install -D -m 644 packaging/deb/opencpn-sync.service "$stage/lib/systemd/system/opencpn-sync.service"
-install -D -m 644 core/sync-daemon/syncd.example.toml "$stage/etc/opencpn-sync/syncd.toml"
+# The configuration can hold the gateway's tokens: readable by root only.
+# systemd hands it to the service as a credential (see the unit).
+install -D -m 600 core/sync-daemon/syncd.example.toml "$stage/etc/opencpn-sync/syncd.toml"
 install -D -m 644 client/web/index.html "$stage/usr/share/opencpn-sync/web/index.html"
 install -D -m 644 core/docs/GATEWAY.md "$stage/usr/share/doc/opencpn-sync/GATEWAY.md"
 install -D -m 644 packaging/deb/copyright "$stage/usr/share/doc/opencpn-sync/copyright"

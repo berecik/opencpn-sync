@@ -5,7 +5,10 @@ After=network-online.target
 Wants=network-online.target
 
 [Service]
-ExecStart=/usr/bin/opencpn-syncd --config /etc/opencpn-sync/syncd.toml
+# The configuration holds the gateway's tokens and is readable by root only;
+# the service gets its own private copy.
+LoadCredential=syncd.toml:/etc/opencpn-sync/syncd.toml
+ExecStart=/usr/bin/opencpn-syncd --config ${CREDENTIALS_DIRECTORY}/syncd.toml
 Restart=on-failure
 RestartSec=5
 
