@@ -103,15 +103,23 @@ plugin imported, and the Flutter client). Not yet: real NMEA 2000 or serial
 hardware, any microcontroller, Windows, iOS, arm64 Linux.
 
 Known gaps, in the order they hurt:
-- on the tablet only loading, discovery (UDP multicast and Zenoh), arriving
-  waypoints and following another node's view were seen; the preferences
-  dialog, the chart picture, the two views and key captions were not tried
-  there;
+- on the tablet the key captions are dark text on a dark bar and cover the
+  scale bar and the zoom buttons; the toolbar toggle by touch, the default
+  node name from the device model and the Networks and NMEA tabs of the
+  preferences dialog were not tried there (seen there: view sync both ways,
+  the chart picture, the two views by a remote order, key orders, the Sync
+  and Clients tabs);
+- the Flutter client beside OpenCPN on the same tablet gets a stale chart
+  picture (OpenCPN does not draw in the background); in portrait it shows
+  bands and its status line sits under the Android task bar;
+- copying the chart window as a fallback (a host that never calls the
+  overlay) has not run since it was limited to that case;
 - the chart picture without OpenGL has never run (OpenCPN crashes on its own
   with `--no_opengl` on the macOS host; the Linux test display never
   painted);
 - the two views were tested through scale only;
-- `key:` actions, navigation mode and colour scheme actions are untested;
+- `key:` actions and navigation mode actions are untested; colour scheme
+  and zoom actions ran on the tablet only;
 - Windows: no build. A Windows machine for it exists with the maintainer.
 
 Next, from the roadmap: finish stage 8 (DNS-SD discovery in the client,
