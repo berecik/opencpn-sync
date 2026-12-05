@@ -16,6 +16,7 @@ public repositories under github.com/berecik; this one ties them together.
 | `core/` | opencpn-sync-core | Rust, Python tools | `sync-proto` (no_std wire format, NMEA 2000 wire logic, orders), `sync-node` (UDP multicast + Zenoh, dedup, virtual NMEA bus, tunnels, client gateway), `sync-ffi` (C interface `sync_core.h`), `sync-daemon` (`opencpn-syncd`), `zgate`, `tools/` |
 | `client/` | opencpn-sync-client | HTML/JS, Flutter | `web/index.html` (served by a node's gateway), `app/` (Flutter: Android, iOS, macOS, web) |
 | `firmware/` | opencpn-sync-firmware | Rust no_std | `sync-endpoint`: endpoint and control panel for microcontrollers; `docs/control-panel.md` |
+| `OpenCPN/` | git subtree of OpenCPN/OpenCPN, tag `Release_5.14.2`, squashed | C++ (wxWidgets) | upstream's sources, to build the application the plugin is tried with; kept unchanged (`git subtree pull --prefix=OpenCPN --squash https://github.com/OpenCPN/OpenCPN <tag>` to move it) |
 | `docs/`, `packaging/deb` | here | | roadmap; the daemon's .deb |
 
 The submodules here follow `main` of each part

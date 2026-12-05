@@ -12,6 +12,7 @@ This repository ties the parts together; each is a repository of its own.
 | `core/` | [opencpn-sync-core](https://github.com/berecik/opencpn-sync-core) | shared libraries and tools: protocol (`no_std`), node with UDP + Zenoh, virtual NMEA bus, tunnels, client gateway, C interface; Python stand-ins for instruments |
 | `client/` | [opencpn-sync-client](https://github.com/berecik/opencpn-sync-client) | client applications: the web page served by a node's gateway, a Flutter app |
 | `firmware/` | [opencpn-sync-firmware](https://github.com/berecik/opencpn-sync-firmware) | endpoint protocol and control panel for small devices on NMEA 2000 / NMEA 0183 |
+| `OpenCPN/` | a copy of [OpenCPN](https://github.com/OpenCPN/OpenCPN) 5.14.2 (git subtree) | the application the plugin is built for and tried with, unchanged |
 | `docs/` | | roadmap and results of each stage (in Polish) |
 
     git clone --recurse-submodules https://github.com/berecik/opencpn-sync
