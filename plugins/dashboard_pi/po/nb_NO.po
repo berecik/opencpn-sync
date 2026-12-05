@@ -1,0 +1,587 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: opencpn\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-22 12:48-0400\n"
+"PO-Revision-Date: 2026-09-24 18:09\n"
+"Last-Translator: \n"
+"Language-Team: Norwegian Bokmal\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: opencpn\n"
+"X-Crowdin-Project-ID: 49843\n"
+"X-Crowdin-Language: nb\n"
+"X-Crowdin-File: /plugins/dashboard_pi/po/dashboard_pi.pot\n"
+"X-Crowdin-File-ID: 111\n"
+
+#: src/clock.cpp:156 src/dial.cpp:518 src/dial.cpp:519 src/gps.cpp:272
+#: src/wind.cpp:69 src/wind_history.cpp:541
+msgid "N"
+msgstr "N"
+
+#: src/dashboard_pi.cpp:268
+msgid "Position"
+msgstr "Posisjon"
+
+#: src/dashboard_pi.cpp:270
+msgid "SOG"
+msgstr "SOG"
+
+#: src/dashboard_pi.cpp:272
+msgid "Speed SOG"
+msgstr ""
+
+#: src/dashboard_pi.cpp:274
+msgid "Speed STW"
+msgstr ""
+
+#: src/dashboard_pi.cpp:276
+msgid "COG"
+msgstr "COG"
+
+#: src/dashboard_pi.cpp:278
+msgid "Mag COG"
+msgstr "Mag COG"
+
+#: src/dashboard_pi.cpp:280
+msgid "GNSS Compass"
+msgstr "GNSS kompass"
+
+#: src/dashboard_pi.cpp:282
+msgid "True Compass"
+msgstr "Sann kompass"
+
+#: src/dashboard_pi.cpp:284
+msgid "STW"
+msgstr "STW"
+
+#: src/dashboard_pi.cpp:286
+msgid "True HDG"
+msgstr "Sann HDG"
+
+#: src/dashboard_pi.cpp:288
+msgid "Mag HDG"
+msgstr "Mag. HDG"
+
+#: src/dashboard_pi.cpp:291
+msgid "App. Wind Angle & Speed"
+msgstr "Tils. vind vinkel & fart"
+
+#: src/dashboard_pi.cpp:293
+msgid "App & True Wind Angle"
+msgstr "Tils. & sann vindvinkel"
+
+#: src/dashboard_pi.cpp:296
+msgid "App. Wind Speed"
+msgstr "Tils. Vindhastighet"
+
+#: src/dashboard_pi.cpp:298
+msgid "True Wind Angle & Speed"
+msgstr "Sann Vindvinkel & fart"
+
+#: src/dashboard_pi.cpp:300
+msgid "Altitude"
+msgstr "Høyde"
+
+#: src/dashboard_pi.cpp:302
+msgid "Altitude Trace"
+msgstr "Høydespor"
+
+#: src/dashboard_pi.cpp:305
+msgid "Depth"
+msgstr "Dybde"
+
+#: src/dashboard_pi.cpp:308
+msgid "Barometric pressure"
+msgstr "Lufttrykk"
+
+#: src/dashboard_pi.cpp:310
+msgid "Water Temp."
+msgstr "Vanntemp."
+
+#: src/dashboard_pi.cpp:312
+msgid "Air Temp."
+msgstr "Luft temp."
+
+#: src/dashboard_pi.cpp:314
+msgid "App. Wind Angle"
+msgstr "Tils. Vindvinkel"
+
+#: src/dashboard_pi.cpp:316
+msgid "True Wind Angle"
+msgstr "Sann Vindvinkel"
+
+#: src/dashboard_pi.cpp:318
+msgid "True Wind Direction"
+msgstr "Sann Vindretning"
+
+#: src/dashboard_pi.cpp:320
+msgid "True Wind Speed"
+msgstr "Sann Vindhastighet"
+
+#: src/dashboard_pi.cpp:322
+msgid "True Wind Dir. & Speed"
+msgstr "Sann Vindretning & fart"
+
+#: src/dashboard_pi.cpp:325
+msgid "VMG"
+msgstr "VMG"
+
+#: src/dashboard_pi.cpp:327
+msgid "VMG Wind"
+msgstr ""
+
+#: src/dashboard_pi.cpp:330
+msgid "Rudder Angle"
+msgstr "Rorvinkel"
+
+#: src/dashboard_pi.cpp:332
+msgid "GNSS in use"
+msgstr "GNSS i bruk"
+
+#: src/dashboard_pi.cpp:334
+msgid "GNSS Status"
+msgstr "GNSS Status"
+
+#: src/dashboard_pi.cpp:336
+msgid "Cursor"
+msgstr "Kursor"
+
+#: src/dashboard_pi.cpp:338
+msgid "GNSS Clock"
+msgstr "GNSS Klokke"
+
+#: src/dashboard_pi.cpp:340
+msgid "Sunrise/Sunset"
+msgstr "Sol opp/ned"
+
+#: src/dashboard_pi.cpp:342
+msgid "Moon phase"
+msgstr "Månefase"
+
+#: src/dashboard_pi.cpp:344
+msgid "Wind history"
+msgstr "Vind histogram"
+
+#: src/dashboard_pi.cpp:346
+msgid "Barometric history"
+msgstr "Barometer histogram"
+
+#: src/dashboard_pi.cpp:348
+msgid "Trip Log"
+msgstr "Turlogg"
+
+#: src/dashboard_pi.cpp:350
+msgid "Sum Log"
+msgstr "Sumlogg"
+
+#: src/dashboard_pi.cpp:352
+msgid "From Ownship"
+msgstr "Fra eget skip"
+
+#: src/dashboard_pi.cpp:354
+msgid "Pitch"
+msgstr "Stamp"
+
+#: src/dashboard_pi.cpp:356
+msgid "Heel"
+msgstr "Helling"
+
+#: src/dashboard_pi.cpp:358
+msgid "Local GNSS Clock"
+msgstr "Lokal GNSS klokke"
+
+#: src/dashboard_pi.cpp:360
+msgid "Local CPU Clock"
+msgstr "Lokal CPU klokke"
+
+#: src/dashboard_pi.cpp:362
+msgid "Local Sunrise/Sunset"
+msgstr "Lokal sol opp/ned"
+
+#: src/dashboard_pi.cpp:364
+msgid "Humidity"
+msgstr ""
+
+#: src/dashboard_pi.cpp:366
+msgid "Windlass"
+msgstr ""
+
+#: src/dashboard_pi.cpp:617 src/dashboard_pi.cpp:963 src/dashboard_pi.cpp:3661
+#: src/dashboard_pi.cpp:3677 src/dashboard_pi.cpp:4210 src/dashboard_pi.cpp:4300
+#: src/dashboard_pi.cpp:5016
+msgid "Dashboard"
+msgstr "Instrumentpanel"
+
+#: src/dashboard_pi.cpp:966
+msgid "Dashboard PlugIn for OpenCPN"
+msgstr "Instrumentutvidelse for OpenCPN"
+
+#: src/dashboard_pi.cpp:971
+msgid "Dashboard PlugIn for OpenCPN\n"
+"Provides navigation instrument display from NMEA source."
+msgstr "Instrument utvidelse for OpenCPN\n"
+"Tilfører navigasjons instrument visning fra NMEA kilder."
+
+#: src/dashboard_pi.cpp:1842 src/dashboard_pi.cpp:2117 src/dashboard_pi.cpp:3121
+#: src/dashboard_pi.cpp:4434
+msgid "Up"
+msgstr "Opp"
+
+#: src/dashboard_pi.cpp:1845 src/dashboard_pi.cpp:2119 src/dashboard_pi.cpp:3123
+#: src/dashboard_pi.cpp:4441
+msgid "Down"
+msgstr "Ned"
+
+#: src/dashboard_pi.cpp:1862 src/dashboard_pi.cpp:2128 src/dashboard_pi.cpp:3110
+msgid "Stbd"
+msgstr "Stbd"
+
+#: src/dashboard_pi.cpp:1865 src/dashboard_pi.cpp:2130 src/dashboard_pi.cpp:3112
+msgid "Port"
+msgstr "B.Bord"
+
+#: src/dashboard_pi.cpp:4148
+msgid "Dashboard preferences"
+msgstr "Dashbord alternativer"
+
+#: src/dashboard_pi.cpp:4151 src/dashboard_pi.cpp:5053 src/dashboard_pi.cpp:5352
+#: src/dashboard_pi.cpp:6364
+msgid "Dialog"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4309
+msgid "show this dashboard"
+msgstr "vis dette instrumentpanel"
+
+#: src/dashboard_pi.cpp:4320
+msgid "Caption:"
+msgstr "Overskrift:"
+
+#: src/dashboard_pi.cpp:4330
+msgid "Orientation:"
+msgstr "Retning:"
+
+#: src/dashboard_pi.cpp:4336 src/dashboard_pi.cpp:5742
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: src/dashboard_pi.cpp:4337 src/dashboard_pi.cpp:5745
+msgid "Horizontal"
+msgstr "Horisontal"
+
+#: src/dashboard_pi.cpp:4368 src/dashboard_pi.cpp:4388 src/dashboard_pi.cpp:5350
+msgid "Instruments"
+msgstr "Instrumenter"
+
+#: src/dashboard_pi.cpp:4401
+msgid "Add"
+msgstr "Legg til"
+
+#: src/dashboard_pi.cpp:4410
+msgid "Edit"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4426
+msgid "Delete"
+msgstr "Slett"
+
+#: src/dashboard_pi.cpp:4454
+msgid "Appearance"
+msgstr "Utseende"
+
+#: src/dashboard_pi.cpp:4457
+msgid "Fonts"
+msgstr "Skrift"
+
+#: src/dashboard_pi.cpp:4466 src/dashboard_pi.cpp:6474
+msgid "Title:"
+msgstr "Tittel:"
+
+#: src/dashboard_pi.cpp:4476 src/dashboard_pi.cpp:6493
+msgid "Data:"
+msgstr "Data:"
+
+#: src/dashboard_pi.cpp:4485 src/dashboard_pi.cpp:6512
+msgid "Label:"
+msgstr "Etikett:"
+
+#: src/dashboard_pi.cpp:4494 src/dashboard_pi.cpp:6521
+msgid "Small:"
+msgstr "Liten:"
+
+#: src/dashboard_pi.cpp:4504
+msgid "Reset:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4509
+msgid "Set dashboard default fonts"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4518
+msgid "Units, Ranges, Formats"
+msgstr "Enheter, Avstander, Formater"
+
+#: src/dashboard_pi.cpp:4526
+msgid "Speedometer max value:"
+msgstr "Speedometer maks verdi:"
+
+#: src/dashboard_pi.cpp:4535
+msgid "Speed Over Ground Damping Factor:"
+msgstr "Fart over grunn dempefaktor:"
+
+#: src/dashboard_pi.cpp:4544
+msgid "COG Damping Factor:"
+msgstr "COG dempefaktor:"
+
+#: src/dashboard_pi.cpp:4553
+msgid "Wind speed Damping Factor:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4562
+msgid "Wind angle Damping Factor:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4571
+msgid "Local Time Offset From UTC:"
+msgstr "Lokal tidsforskyvning fra UTC:"
+
+#: src/dashboard_pi.cpp:4596
+msgid "Boat speed units:"
+msgstr "Båtens fartenheter:"
+
+#: src/dashboard_pi.cpp:4599 src/dashboard_pi.cpp:4663
+msgid "Honor OpenCPN settings"
+msgstr "OpenCPN ære innstillinger"
+
+#: src/dashboard_pi.cpp:4599 src/dashboard_pi.cpp:4686
+msgid "Kts"
+msgstr "Knop"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "mph"
+msgstr "mph"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "km/h"
+msgstr "km/t"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "m/s"
+msgstr "m/s"
+
+#: src/dashboard_pi.cpp:4614
+msgid "Depth units:"
+msgstr "Dybde enheter:"
+
+#: src/dashboard_pi.cpp:4618 src/dashboard_pi.cpp:4665
+msgid "Meters"
+msgstr "Meter"
+
+#: src/dashboard_pi.cpp:4618
+msgid "Feet"
+msgstr "Fot"
+
+#: src/dashboard_pi.cpp:4618
+msgid "Fathoms"
+msgstr "Favner"
+
+#: src/dashboard_pi.cpp:4619
+msgid "Inches"
+msgstr "Tommer"
+
+#: src/dashboard_pi.cpp:4619
+msgid "Centimeters"
+msgstr "Centimeter"
+
+#: src/dashboard_pi.cpp:4631
+#, c-format
+msgid "Depth Offset (%s):"
+msgstr "Dybde forskyvning (%s):"
+
+#: src/dashboard_pi.cpp:4660
+msgid "Distance units:"
+msgstr "Distanseenheter:"
+
+#: src/dashboard_pi.cpp:4664
+msgid "Nautical miles"
+msgstr "Nautiske mil"
+
+#: src/dashboard_pi.cpp:4664
+msgid "Statute miles"
+msgstr "Statute mil"
+
+#: src/dashboard_pi.cpp:4665
+msgid "Kilometers"
+msgstr "Kilometer"
+
+#: src/dashboard_pi.cpp:4683
+msgid "Wind speed units:"
+msgstr "Fartsenheter for vind:"
+
+#: src/dashboard_pi.cpp:4700
+msgid "Temperature units:"
+msgstr "Temperaturenheter"
+
+#: src/dashboard_pi.cpp:4703
+msgid "Celsius"
+msgstr "Celcius"
+
+#: src/dashboard_pi.cpp:4703
+msgid "Fahrenheit"
+msgstr "Fahrenheit"
+
+#: src/dashboard_pi.cpp:4703
+msgid "Kelvin"
+msgstr "Kelvin"
+
+#: src/dashboard_pi.cpp:4719 src/dashboard_pi.cpp:4754
+msgid "Other selections"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4729 src/dashboard_pi.cpp:4764
+msgid "Use internal Sumlog."
+msgstr ""
+
+#: src/dashboard_pi.cpp:4730 src/dashboard_pi.cpp:4771
+msgid "Enter new value if desired"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4746 src/dashboard_pi.cpp:4788
+msgid "Use N2K & SignalK true wind data over ground.\n"
+"(Instead of through water)"
+msgstr "Bruk N2K & SignalK sanne vinddata over grunn.\n"
+"(I stedet for gjennom vann)"
+
+#: src/dashboard_pi.cpp:5312
+msgid "Add instrument"
+msgstr "Legg til instrument"
+
+#: src/dashboard_pi.cpp:5317
+msgid "Select instrument to add:"
+msgstr "Velg instrument:"
+
+#: src/dashboard_pi.cpp:5722
+msgid "Menu"
+msgstr ""
+
+#: src/dashboard_pi.cpp:5726 src/dashboard_pi.cpp:5752
+msgid "Preferences..."
+msgstr "Alternativer..."
+
+#: src/dashboard_pi.cpp:5731
+msgid "Resize..."
+msgstr "Endre størrelse..."
+
+#: src/dashboard_pi.cpp:5739
+msgid "Undock"
+msgstr "Løsne"
+
+#: src/dashboard_pi.cpp:6341
+msgid "Choose font"
+msgstr "Velg skrifttype"
+
+#: src/dashboard_pi.cpp:6483
+msgid "Title background color:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6502
+msgid "Data background color:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6530
+msgid "Arrow 1 Color :"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6540
+msgid "Arrow 2 Color :"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6567
+msgid "Set default"
+msgstr ""
+
+#: src/dial.cpp:518 src/wind.cpp:69 src/wind_history.cpp:545
+msgid "NE"
+msgstr "NØ"
+
+#: src/dial.cpp:518 src/gps.cpp:276 src/wind.cpp:69 src/wind_history.cpp:549
+msgid "E"
+msgstr "Ø"
+
+#: src/dial.cpp:518 src/wind.cpp:69 src/wind_history.cpp:553
+msgid "SE"
+msgstr "SØ"
+
+#: src/dial.cpp:518 src/gps.cpp:280 src/wind.cpp:70 src/wind_history.cpp:557
+msgid "S"
+msgstr "S"
+
+#: src/dial.cpp:519 src/wind.cpp:70 src/wind_history.cpp:561
+msgid "SW"
+msgstr "SV"
+
+#: src/dial.cpp:519 src/gps.cpp:284 src/wind.cpp:70 src/wind_history.cpp:565
+msgid "W"
+msgstr "V"
+
+#: src/dial.cpp:519 src/wind.cpp:70 src/wind_history.cpp:569
+msgid "NW"
+msgstr "NW"
+
+#: src/instrument.cpp:439
+msgid " true"
+msgstr " sann"
+
+#: src/instrument.cpp:442
+msgid " mag"
+msgstr " mag"
+
+#: src/wind_history.cpp:54 src/wind_history.cpp:129
+msgid "-"
+msgstr "-"
+
+#: src/wind_history.cpp:401
+#, c-format
+msgid "--- %s"
+msgstr ""
+
+#: src/wind_history.cpp:543
+msgid "NNE"
+msgstr "NNØ"
+
+#: src/wind_history.cpp:547
+msgid "ENE"
+msgstr "ØNØ"
+
+#: src/wind_history.cpp:551
+msgid "ESE"
+msgstr "ØSØ"
+
+#: src/wind_history.cpp:555
+msgid "SSE"
+msgstr "SSØ"
+
+#: src/wind_history.cpp:559
+msgid "SSW"
+msgstr "SSV"
+
+#: src/wind_history.cpp:563
+msgid "WSW"
+msgstr "VSV"
+
+#: src/wind_history.cpp:567
+msgid "WNW"
+msgstr "VNV"
+
+#: src/wind_history.cpp:571
+msgid "NNW"
+msgstr "NNV"
+
+#: src/wind_history.cpp:784
+#, c-format
+msgid " Max %.1f %s since %02d:%02d  Overall %.1f"
+msgstr ""

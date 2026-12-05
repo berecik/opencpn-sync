@@ -1,0 +1,586 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: opencpn\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-22 12:48-0400\n"
+"PO-Revision-Date: 2026-09-24 18:09\n"
+"Last-Translator: \n"
+"Language-Team: Turkish\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: opencpn\n"
+"X-Crowdin-Project-ID: 49843\n"
+"X-Crowdin-Language: tr\n"
+"X-Crowdin-File: /plugins/dashboard_pi/po/dashboard_pi.pot\n"
+"X-Crowdin-File-ID: 111\n"
+
+#: src/clock.cpp:156 src/dial.cpp:518 src/dial.cpp:519 src/gps.cpp:272
+#: src/wind.cpp:69 src/wind_history.cpp:541
+msgid "N"
+msgstr "K"
+
+#: src/dashboard_pi.cpp:268
+msgid "Position"
+msgstr "Mevki"
+
+#: src/dashboard_pi.cpp:270
+msgid "SOG"
+msgstr "SOG"
+
+#: src/dashboard_pi.cpp:272
+msgid "Speed SOG"
+msgstr ""
+
+#: src/dashboard_pi.cpp:274
+msgid "Speed STW"
+msgstr ""
+
+#: src/dashboard_pi.cpp:276
+msgid "COG"
+msgstr "COG"
+
+#: src/dashboard_pi.cpp:278
+msgid "Mag COG"
+msgstr "Manyetik COG"
+
+#: src/dashboard_pi.cpp:280
+msgid "GNSS Compass"
+msgstr ""
+
+#: src/dashboard_pi.cpp:282
+msgid "True Compass"
+msgstr "Gerçek Pusula"
+
+#: src/dashboard_pi.cpp:284
+msgid "STW"
+msgstr "STW"
+
+#: src/dashboard_pi.cpp:286
+msgid "True HDG"
+msgstr "Gerçek HDG"
+
+#: src/dashboard_pi.cpp:288
+msgid "Mag HDG"
+msgstr "Manyetik HDG"
+
+#: src/dashboard_pi.cpp:291
+msgid "App. Wind Angle & Speed"
+msgstr "Nispi Rüzgar Açısı & Hızı"
+
+#: src/dashboard_pi.cpp:293
+msgid "App & True Wind Angle"
+msgstr "Nispi & Hakiki Rüzgar Açısı"
+
+#: src/dashboard_pi.cpp:296
+msgid "App. Wind Speed"
+msgstr "Nispi Rüzgar Hızı"
+
+#: src/dashboard_pi.cpp:298
+msgid "True Wind Angle & Speed"
+msgstr "Hakiki Rüzgar Açısı & Hızı"
+
+#: src/dashboard_pi.cpp:300
+msgid "Altitude"
+msgstr ""
+
+#: src/dashboard_pi.cpp:302
+msgid "Altitude Trace"
+msgstr ""
+
+#: src/dashboard_pi.cpp:305
+msgid "Depth"
+msgstr "Derinlik"
+
+#: src/dashboard_pi.cpp:308
+msgid "Barometric pressure"
+msgstr "Barometrik Basınç"
+
+#: src/dashboard_pi.cpp:310
+msgid "Water Temp."
+msgstr "Su Sıcaklığı"
+
+#: src/dashboard_pi.cpp:312
+msgid "Air Temp."
+msgstr "Hava Sıcaklığı"
+
+#: src/dashboard_pi.cpp:314
+msgid "App. Wind Angle"
+msgstr "Nispi Rüzgar Açısı"
+
+#: src/dashboard_pi.cpp:316
+msgid "True Wind Angle"
+msgstr "Hakiki Rüzgar Açısı"
+
+#: src/dashboard_pi.cpp:318
+msgid "True Wind Direction"
+msgstr "Hakiki Rüzgar Yönü"
+
+#: src/dashboard_pi.cpp:320
+msgid "True Wind Speed"
+msgstr "Hakiki Rüzgar Hızı"
+
+#: src/dashboard_pi.cpp:322
+msgid "True Wind Dir. & Speed"
+msgstr "Hakiki Rüzgar Yönü&Hızı"
+
+#: src/dashboard_pi.cpp:325
+msgid "VMG"
+msgstr "VMG"
+
+#: src/dashboard_pi.cpp:327
+msgid "VMG Wind"
+msgstr ""
+
+#: src/dashboard_pi.cpp:330
+msgid "Rudder Angle"
+msgstr "Düzmen Açısı"
+
+#: src/dashboard_pi.cpp:332
+msgid "GNSS in use"
+msgstr ""
+
+#: src/dashboard_pi.cpp:334
+msgid "GNSS Status"
+msgstr ""
+
+#: src/dashboard_pi.cpp:336
+msgid "Cursor"
+msgstr "Fare"
+
+#: src/dashboard_pi.cpp:338
+msgid "GNSS Clock"
+msgstr ""
+
+#: src/dashboard_pi.cpp:340
+msgid "Sunrise/Sunset"
+msgstr "Gündoğumu/Günbatımı"
+
+#: src/dashboard_pi.cpp:342
+msgid "Moon phase"
+msgstr "Ay Dönümü"
+
+#: src/dashboard_pi.cpp:344
+msgid "Wind history"
+msgstr "Rüzgar Geçmişi"
+
+#: src/dashboard_pi.cpp:346
+msgid "Barometric history"
+msgstr "Barometre Geçmişi"
+
+#: src/dashboard_pi.cpp:348
+msgid "Trip Log"
+msgstr "Yolculuk Kütüğü"
+
+#: src/dashboard_pi.cpp:350
+msgid "Sum Log"
+msgstr "Toplam Kütük"
+
+#: src/dashboard_pi.cpp:352
+msgid "From Ownship"
+msgstr "Teknemden"
+
+#: src/dashboard_pi.cpp:354
+msgid "Pitch"
+msgstr "Eğim"
+
+#: src/dashboard_pi.cpp:356
+msgid "Heel"
+msgstr ""
+
+#: src/dashboard_pi.cpp:358
+msgid "Local GNSS Clock"
+msgstr ""
+
+#: src/dashboard_pi.cpp:360
+msgid "Local CPU Clock"
+msgstr "Yerel CPU Saati"
+
+#: src/dashboard_pi.cpp:362
+msgid "Local Sunrise/Sunset"
+msgstr "Yerel Gün Doğumu/Batımı"
+
+#: src/dashboard_pi.cpp:364
+msgid "Humidity"
+msgstr ""
+
+#: src/dashboard_pi.cpp:366
+msgid "Windlass"
+msgstr ""
+
+#: src/dashboard_pi.cpp:617 src/dashboard_pi.cpp:963 src/dashboard_pi.cpp:3661
+#: src/dashboard_pi.cpp:3677 src/dashboard_pi.cpp:4210 src/dashboard_pi.cpp:4300
+#: src/dashboard_pi.cpp:5016
+msgid "Dashboard"
+msgstr "Gösterge Paneli"
+
+#: src/dashboard_pi.cpp:966
+msgid "Dashboard PlugIn for OpenCPN"
+msgstr "OpenCPN için Gösterge Paneli Eklentisi"
+
+#: src/dashboard_pi.cpp:971
+msgid "Dashboard PlugIn for OpenCPN\n"
+"Provides navigation instrument display from NMEA source."
+msgstr "OpenCPN için Gösterge Paneli Eklentisi\n"
+"NMEA kaynağından aldığı seyir verilerini gösterir."
+
+#: src/dashboard_pi.cpp:1842 src/dashboard_pi.cpp:2117 src/dashboard_pi.cpp:3121
+#: src/dashboard_pi.cpp:4434
+msgid "Up"
+msgstr "Yukarı"
+
+#: src/dashboard_pi.cpp:1845 src/dashboard_pi.cpp:2119 src/dashboard_pi.cpp:3123
+#: src/dashboard_pi.cpp:4441
+msgid "Down"
+msgstr "Aşağı"
+
+#: src/dashboard_pi.cpp:1862 src/dashboard_pi.cpp:2128 src/dashboard_pi.cpp:3110
+msgid "Stbd"
+msgstr ""
+
+#: src/dashboard_pi.cpp:1865 src/dashboard_pi.cpp:2130 src/dashboard_pi.cpp:3112
+msgid "Port"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4148
+msgid "Dashboard preferences"
+msgstr "Gösterge PAneli YApılandırması"
+
+#: src/dashboard_pi.cpp:4151 src/dashboard_pi.cpp:5053 src/dashboard_pi.cpp:5352
+#: src/dashboard_pi.cpp:6364
+msgid "Dialog"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4309
+msgid "show this dashboard"
+msgstr "Bu gösterge panelini göster."
+
+#: src/dashboard_pi.cpp:4320
+msgid "Caption:"
+msgstr "Başlık:"
+
+#: src/dashboard_pi.cpp:4330
+msgid "Orientation:"
+msgstr "Yönelim:"
+
+#: src/dashboard_pi.cpp:4336 src/dashboard_pi.cpp:5742
+msgid "Vertical"
+msgstr "Dikey"
+
+#: src/dashboard_pi.cpp:4337 src/dashboard_pi.cpp:5745
+msgid "Horizontal"
+msgstr "Yatay"
+
+#: src/dashboard_pi.cpp:4368 src/dashboard_pi.cpp:4388 src/dashboard_pi.cpp:5350
+msgid "Instruments"
+msgstr "Aletler"
+
+#: src/dashboard_pi.cpp:4401
+msgid "Add"
+msgstr "Ekle"
+
+#: src/dashboard_pi.cpp:4410
+msgid "Edit"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4426
+msgid "Delete"
+msgstr "Sil"
+
+#: src/dashboard_pi.cpp:4454
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/dashboard_pi.cpp:4457
+msgid "Fonts"
+msgstr "Harf biçimi"
+
+#: src/dashboard_pi.cpp:4466 src/dashboard_pi.cpp:6474
+msgid "Title:"
+msgstr "Ünvan:"
+
+#: src/dashboard_pi.cpp:4476 src/dashboard_pi.cpp:6493
+msgid "Data:"
+msgstr "Veri:"
+
+#: src/dashboard_pi.cpp:4485 src/dashboard_pi.cpp:6512
+msgid "Label:"
+msgstr "Etiket:"
+
+#: src/dashboard_pi.cpp:4494 src/dashboard_pi.cpp:6521
+msgid "Small:"
+msgstr "Küçük:"
+
+#: src/dashboard_pi.cpp:4504
+msgid "Reset:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4509
+msgid "Set dashboard default fonts"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4518
+msgid "Units, Ranges, Formats"
+msgstr "Birimler, Aralıklar, Biçimler"
+
+#: src/dashboard_pi.cpp:4526
+msgid "Speedometer max value:"
+msgstr "Hızölçerin en yüksek değeri:"
+
+#: src/dashboard_pi.cpp:4535
+msgid "Speed Over Ground Damping Factor:"
+msgstr "Yere Göre Süratin Sönümleme Faktörü:"
+
+#: src/dashboard_pi.cpp:4544
+msgid "COG Damping Factor:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4553
+msgid "Wind speed Damping Factor:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4562
+msgid "Wind angle Damping Factor:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4571
+msgid "Local Time Offset From UTC:"
+msgstr "UTC'den Yerel Saat Düzeltmesi:"
+
+#: src/dashboard_pi.cpp:4596
+msgid "Boat speed units:"
+msgstr "Tekne hız birimleri"
+
+#: src/dashboard_pi.cpp:4599 src/dashboard_pi.cpp:4663
+msgid "Honor OpenCPN settings"
+msgstr "OpenCPN yapılandırmasına uy."
+
+#: src/dashboard_pi.cpp:4599 src/dashboard_pi.cpp:4686
+msgid "Kts"
+msgstr "Kts"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "mph"
+msgstr "mph"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "km/h"
+msgstr "km/s"
+
+#: src/dashboard_pi.cpp:4600 src/dashboard_pi.cpp:4686
+msgid "m/s"
+msgstr "m/s"
+
+#: src/dashboard_pi.cpp:4614
+msgid "Depth units:"
+msgstr "Derinlik birimleri:"
+
+#: src/dashboard_pi.cpp:4618 src/dashboard_pi.cpp:4665
+msgid "Meters"
+msgstr "Metre"
+
+#: src/dashboard_pi.cpp:4618
+msgid "Feet"
+msgstr "Fit"
+
+#: src/dashboard_pi.cpp:4618
+msgid "Fathoms"
+msgstr "Kulaç"
+
+#: src/dashboard_pi.cpp:4619
+msgid "Inches"
+msgstr "İnç"
+
+#: src/dashboard_pi.cpp:4619
+msgid "Centimeters"
+msgstr "Santimetre"
+
+#: src/dashboard_pi.cpp:4631
+#, c-format
+msgid "Depth Offset (%s):"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4660
+msgid "Distance units:"
+msgstr "Mesafe birimleri"
+
+#: src/dashboard_pi.cpp:4664
+msgid "Nautical miles"
+msgstr "Deniz mili"
+
+#: src/dashboard_pi.cpp:4664
+msgid "Statute miles"
+msgstr "Kara mili"
+
+#: src/dashboard_pi.cpp:4665
+msgid "Kilometers"
+msgstr "Kilometre"
+
+#: src/dashboard_pi.cpp:4683
+msgid "Wind speed units:"
+msgstr "Rüzgar hızı birimleri:"
+
+#: src/dashboard_pi.cpp:4700
+msgid "Temperature units:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4703
+msgid "Celsius"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4703
+msgid "Fahrenheit"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4703
+msgid "Kelvin"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4719 src/dashboard_pi.cpp:4754
+msgid "Other selections"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4729 src/dashboard_pi.cpp:4764
+msgid "Use internal Sumlog."
+msgstr ""
+
+#: src/dashboard_pi.cpp:4730 src/dashboard_pi.cpp:4771
+msgid "Enter new value if desired"
+msgstr ""
+
+#: src/dashboard_pi.cpp:4746 src/dashboard_pi.cpp:4788
+msgid "Use N2K & SignalK true wind data over ground.\n"
+"(Instead of through water)"
+msgstr ""
+
+#: src/dashboard_pi.cpp:5312
+msgid "Add instrument"
+msgstr "Alet ekle"
+
+#: src/dashboard_pi.cpp:5317
+msgid "Select instrument to add:"
+msgstr "Eklenecek aleti seç:"
+
+#: src/dashboard_pi.cpp:5722
+msgid "Menu"
+msgstr ""
+
+#: src/dashboard_pi.cpp:5726 src/dashboard_pi.cpp:5752
+msgid "Preferences..."
+msgstr "Yapılandırma"
+
+#: src/dashboard_pi.cpp:5731
+msgid "Resize..."
+msgstr ""
+
+#: src/dashboard_pi.cpp:5739
+msgid "Undock"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6341
+msgid "Choose font"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6483
+msgid "Title background color:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6502
+msgid "Data background color:"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6530
+msgid "Arrow 1 Color :"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6540
+msgid "Arrow 2 Color :"
+msgstr ""
+
+#: src/dashboard_pi.cpp:6567
+msgid "Set default"
+msgstr ""
+
+#: src/dial.cpp:518 src/wind.cpp:69 src/wind_history.cpp:545
+msgid "NE"
+msgstr "KD"
+
+#: src/dial.cpp:518 src/gps.cpp:276 src/wind.cpp:69 src/wind_history.cpp:549
+msgid "E"
+msgstr "D"
+
+#: src/dial.cpp:518 src/wind.cpp:69 src/wind_history.cpp:553
+msgid "SE"
+msgstr "GD"
+
+#: src/dial.cpp:518 src/gps.cpp:280 src/wind.cpp:70 src/wind_history.cpp:557
+msgid "S"
+msgstr "G"
+
+#: src/dial.cpp:519 src/wind.cpp:70 src/wind_history.cpp:561
+msgid "SW"
+msgstr "GB"
+
+#: src/dial.cpp:519 src/gps.cpp:284 src/wind.cpp:70 src/wind_history.cpp:565
+msgid "W"
+msgstr "W"
+
+#: src/dial.cpp:519 src/wind.cpp:70 src/wind_history.cpp:569
+msgid "NW"
+msgstr "KB"
+
+#: src/instrument.cpp:439
+msgid " true"
+msgstr " hakiki"
+
+#: src/instrument.cpp:442
+msgid " mag"
+msgstr "manyetik"
+
+#: src/wind_history.cpp:54 src/wind_history.cpp:129
+msgid "-"
+msgstr ""
+
+#: src/wind_history.cpp:401
+#, c-format
+msgid "--- %s"
+msgstr ""
+
+#: src/wind_history.cpp:543
+msgid "NNE"
+msgstr "KKD"
+
+#: src/wind_history.cpp:547
+msgid "ENE"
+msgstr "DKD"
+
+#: src/wind_history.cpp:551
+msgid "ESE"
+msgstr "DGD"
+
+#: src/wind_history.cpp:555
+msgid "SSE"
+msgstr "GGD"
+
+#: src/wind_history.cpp:559
+msgid "SSW"
+msgstr "GGB"
+
+#: src/wind_history.cpp:563
+msgid "WSW"
+msgstr "BKB"
+
+#: src/wind_history.cpp:567
+msgid "WNW"
+msgstr "BKB"
+
+#: src/wind_history.cpp:571
+msgid "NNW"
+msgstr "KKB"
+
+#: src/wind_history.cpp:784
+#, c-format
+msgid " Max %.1f %s since %02d:%02d  Overall %.1f"
+msgstr ""
