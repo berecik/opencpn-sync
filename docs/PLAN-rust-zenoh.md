@@ -515,7 +515,20 @@ Zostaje:
   wersja armhf; wpis w katalogu wtyczek (OpenCPN na iOS nie istnieje);
 - wersja wtyczki dla Windows.
 
-### 9. Synchronizacja map jako plików
+### 9. Synchronizacja map jako plików — ROZPOCZĘTY (2026-12-05)
+
+Zrobione (rdzeń 0.10.0, opencpn-sync-core #5): host udostępnia w bramce
+grupy katalogów map (`/charts`, `/charts/index`, `/charts/data`: pliki grupy
+jako jeden strumień bajtów, kawałkami, związany z wersją listy plików), a
+drugi host trzyma kopię, która wznawia pobieranie w miejscu przerwania i
+śledzi zmiany (`gateway::shares`, `gateway::fetch`, `sc_gateway_share`;
+w demonie `[[gateway.share]]` i `[[charts]]`). Założenie opiekuna: pliki map
+mają tylko hosty i demony; klient pokazuje ekran hosta i plików nie
+potrzebuje. Co sprawdzono: opis w opencpn-sync-core #5.
+Nie zrobione: strona wtyczki (wywołanie `sc_gateway_share`, katalog
+zarządzany, przebudowa biblioteki map), tag `v0.10.0` rdzenia i przesunięcie
+przypięcia rdzenia we wtyczce. Pierwotny zarys etapu:
+
 - wspólne grupy map: manifest grupy (lista plików, rozmiary, skróty) jest
   zwykłym zsynchronizowanym obiektem; jedna grupa może być oznaczona jako
   domyślna;

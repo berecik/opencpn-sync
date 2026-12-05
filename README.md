@@ -1,8 +1,13 @@
 # opencpn-sync
 
-Keeps OpenCPN instances, and what is around them on a boat, in step: chart
-view, routes and waypoints, and the NMEA data each one receives, over IP
-networks and over the instrument buses themselves.
+The repository of **MarysiaNav**, the navigation system of Marysia R&D.
+
+MarysiaNav keeps OpenCPN instances, and what is around them on a boat, in
+step: chart view, routes and waypoints, and the NMEA data each one
+receives, over IP networks and over the instrument buses themselves. Its
+parts are an OpenCPN plugin ("Sync"), a daemon for machines without
+OpenCPN, clients for phones, tablets and browsers, and firmware for small
+devices on the buses.
 
 This repository ties the parts together; each is a repository of its own.
 
@@ -32,9 +37,11 @@ opencpn-sync`.
 
 Plugin 0.6.0 is released for macOS, the Flatpak OpenCPN and Debian / Ubuntu
 on x86-64 and submitted to the Alpha plugin catalog of OpenCPN. On `main`
-(plugin 0.7, core 0.9): the chart as OpenCPN draws it in the clients, a
+(plugin 0.7, core 0.10): the chart as OpenCPN draws it in the clients, a
 shared and an own view per instance, hardware controls, a Flutter client,
-and a build for OpenCPN on Android that runs on one tablet. Everything is
+a build for OpenCPN on Android that runs on one tablet, and chart files
+copied from host to host through the gateway (in the core and the daemon;
+the plugin does not offer it yet). Everything is
 experimental: it has run between macOS and Linux hosts, on one Android
 tablet and on simulated buses, not yet on real NMEA 2000 or serial hardware,
 and no firmware has run on a microcontroller. See `docs/PLAN-rust-zenoh.md`;
