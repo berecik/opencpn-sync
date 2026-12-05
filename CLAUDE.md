@@ -1,12 +1,13 @@
 # Context for Claude: opencpn-sync
 
-State of the project on 2026-12-03. Keep this file current when a stage
+State of the project on 2026-12-05. Keep this file current when a stage
 closes or a rule changes; the stage-by-stage record is
 `docs/PLAN-rust-zenoh.md` (in Polish).
 
 ## What this is
 
-Several running OpenCPN instances, and devices around them on a boat, kept in
+MarysiaNav, the navigation system of Marysia R&D: several running OpenCPN
+instances, and devices around them on a boat, kept in
 step: chart view, display switches, waypoints and routes, NMEA data. Five
 public repositories under github.com/berecik; this one ties them together.
 
@@ -80,7 +81,9 @@ instances in the background (`open -g -n` on macOS).
 ## Where things stand
 
 Versions: plugin 0.7.0 on `main` (released: 0.6.0, in a pull request to
-OpenCPN's Alpha catalog, OpenCPN/plugins #1514, unanswered); core v0.9.0.
+OpenCPN's Alpha catalog, OpenCPN/plugins #1514, unanswered); core 0.10.0 on `main`
+(tagged: v0.9.0;
+the plugin still pins v0.9.0).
 
 Done and merged:
 - stages 1-6: Rust core behind a C interface, UDP + Zenoh at once with
@@ -96,7 +99,12 @@ Done and merged:
   `LocalView`) - a hard requirement of the maintainer; orders from input
   devices (`FOLLOW`, `KEY`), key actions (`Keys`) and captions
   (`KeyLabels`); control panel code and design in the firmware; the plugin
-  built for OpenCPN on Android (arm64).
+  built for OpenCPN on Android (arm64);
+- stage 9 (begun): chart files from host to host in the core and the
+  daemon (`gateway::shares`, `gateway::fetch`, `sc_gateway_share`,
+  `[[gateway.share]]` and `[[charts]]` in the daemon's configuration, core
+  0.10.0). Only hosts and daemons hold chart files; a client shows a host's
+  screen and needs none. The plugin does not call `sc_gateway_share` yet.
 
 Run on real things: macOS and Linux hosts (source-built OpenCPN, Flatpak,
 Debian 12); one Android tablet (OpenCPN 5.14.2 from Google Play with the
@@ -118,6 +126,9 @@ Known gaps, in the order they hurt:
 - the chart picture without OpenGL has never run (OpenCPN crashes on its own
   with `--no_opengl` on the macOS host; the Linux test display never
   painted);
+- chart sharing: the plugin's side is not written, the core is not tagged
+  v0.10.0 and the plugin's pin has not moved; what was tested is in
+  opencpn-sync-core #5;
 - the two views were tested through scale only;
 - `key:` actions and navigation mode actions are untested; colour scheme
   and zoom actions ran on the tablet only;
