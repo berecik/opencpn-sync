@@ -14,3 +14,6 @@
 	path = firmware
 	url = https://github.com/berecik/opencpn-sync-firmware.git
 	branch = main
+[submodule "OpenCPN/flatpak/org.opencpn.OpenCPN"]
+	path = OpenCPN/flatpak/org.opencpn.OpenCPN
+	url = https://github.com/flathub/org.opencpn.OpenCPN.git
