@@ -7,7 +7,7 @@ closes or a rule changes; the stage-by-stage record is
 ## What this is
 
 Several running OpenCPN instances, and devices around them on a boat, kept in
-step: chart view, display switches, waypoints and routes, NMEA data. Five
+step: chart view, display switches, waypoints and routes, NMEA data. Six
 public repositories under github.com/berecik; this one ties them together.
 
 | Path here | Repository | Language | What |
@@ -16,6 +16,7 @@ public repositories under github.com/berecik; this one ties them together.
 | `core/` | opencpn-sync-core | Rust, Python tools | `sync-proto` (no_std wire format, NMEA 2000 wire logic, orders), `sync-node` (UDP multicast + Zenoh, dedup, virtual NMEA bus, tunnels, client gateway), `sync-ffi` (C interface `sync_core.h`), `sync-daemon` (`opencpn-syncd`), `zgate`, `tools/` |
 | `client/` | opencpn-sync-client | HTML/JS, Flutter | `web/index.html` (served by a node's gateway), `app/` (Flutter: Android, iOS, macOS, web) |
 | `firmware/` | opencpn-sync-firmware | Rust no_std | `sync-endpoint`: endpoint and control panel for microcontrollers; `docs/control-panel.md` |
+| `mobile/` | MobileCPN | Dart (Flutter), C++, Kotlin, Swift; submodules `third_party/OpenCPN`, `third_party/OpenCPN-Android` | a navigation application for Android and iOS on OpenCPN's chart code, also a client of a node's gateway; its own `CLAUDE.md` and `docs/` |
 | `docs/`, `packaging/deb` | here | | roadmap; the daemon's .deb |
 
 The submodules here follow `main` of each part

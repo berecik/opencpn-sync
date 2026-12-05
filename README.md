@@ -12,9 +12,15 @@ This repository ties the parts together; each is a repository of its own.
 | `core/` | [opencpn-sync-core](https://github.com/berecik/opencpn-sync-core) | shared libraries and tools: protocol (`no_std`), node with UDP + Zenoh, virtual NMEA bus, tunnels, client gateway, C interface; Python stand-ins for instruments |
 | `client/` | [opencpn-sync-client](https://github.com/berecik/opencpn-sync-client) | client applications: the web page served by a node's gateway, a Flutter app |
 | `firmware/` | [opencpn-sync-firmware](https://github.com/berecik/opencpn-sync-firmware) | endpoint protocol and control panel for small devices on NMEA 2000 / NMEA 0183 |
+| `mobile/` | [MobileCPN](https://github.com/berecik/MobileCPN) | a navigation application for Android and iOS (Flutter on OpenCPN's chart code), also a client of a node's gateway |
 | `docs/` | | roadmap and results of each stage (in Polish) |
 
-    git clone --recurse-submodules https://github.com/berecik/opencpn-sync
+    git clone https://github.com/berecik/opencpn-sync
+    cd opencpn-sync && git submodule update --init
+
+Without `--recursive`: `mobile/` has the OpenCPN sources as submodules of
+its own, and the plugin its pinned core and client; fetch those where you
+work on them (`git -C plugin submodule update --init`).
 
 The plugin pins the versions of the core and the client it is built with
 (its own submodules); the copies here follow the latest state of each part.
