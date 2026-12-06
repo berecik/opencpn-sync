@@ -81,9 +81,8 @@ instances in the background (`open -g -n` on macOS).
 ## Where things stand
 
 Versions: plugin 0.7.0 on `main` (released: 0.6.0, in a pull request to
-OpenCPN's Alpha catalog, OpenCPN/plugins #1514, unanswered); core 0.10.0 on `main`
-(tagged: v0.9.0;
-the plugin still pins v0.9.0).
+OpenCPN's Alpha catalog, OpenCPN/plugins #1514, unanswered); core v0.10.0, which
+the plugin pins.
 
 Done and merged:
 - stages 1-6: Rust core behind a C interface, UDP + Zenoh at once with
@@ -126,8 +125,8 @@ Known gaps, in the order they hurt:
 - the chart picture without OpenGL has never run (OpenCPN crashes on its own
   with `--no_opengl` on the macOS host; the Linux test display never
   painted);
-- chart sharing: the plugin's side is not written, the core is not tagged
-  v0.10.0 and the plugin's pin has not moved; what was tested is in
+- chart sharing: the plugin's side is not written (it pins core v0.10.0
+  but does not call `sc_gateway_share`); what was tested is in
   opencpn-sync-core #5;
 - the two views were tested through scale only;
 - `key:` actions and navigation mode actions are untested; colour scheme

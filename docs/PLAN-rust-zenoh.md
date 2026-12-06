@@ -525,9 +525,9 @@ drugi host trzyma kopię, która wznawia pobieranie w miejscu przerwania i
 w demonie `[[gateway.share]]` i `[[charts]]`). Założenie opiekuna: pliki map
 mają tylko hosty i demony; klient pokazuje ekran hosta i plików nie
 potrzebuje. Co sprawdzono: opis w opencpn-sync-core #5.
+Rdzeń ma tag `v0.10.0` i wtyczka jest do niego przypięta (2026-12-06).
 Nie zrobione: strona wtyczki (wywołanie `sc_gateway_share`, katalog
-zarządzany, przebudowa biblioteki map), tag `v0.10.0` rdzenia i przesunięcie
-przypięcia rdzenia we wtyczce. Pierwotny zarys etapu:
+zarządzany, przebudowa biblioteki map). Pierwotny zarys etapu:
 
 - wspólne grupy map: manifest grupy (lista plików, rozmiary, skróty) jest
   zwykłym zsynchronizowanym obiektem; jedna grupa może być oznaczona jako
