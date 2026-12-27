@@ -526,8 +526,22 @@ w demonie `[[gateway.share]]` i `[[charts]]`). Założenie opiekuna: pliki map
 mają tylko hosty i demony; klient pokazuje ekran hosta i plików nie
 potrzebuje. Co sprawdzono: opis w opencpn-sync-core #5.
 Rdzeń ma tag `v0.10.0` i wtyczka jest do niego przypięta (2026-12-06).
-Nie zrobione: strona wtyczki (wywołanie `sc_gateway_share`, katalog
-zarządzany, przebudowa biblioteki map). Pierwotny zarys etapu:
+Strona wtyczki (2026-12-27, sync_pi #10 i #11, rdzeń 0.11.0 z tagiem
+`v0.11.0`, opencpn-sync-core #7): `ShareCharts` i `ShareName` oddają
+katalogi map OpenCPN rdzeniowi (`sc_gateway_share`); `FetchCharts`
+(`adres:port/grupa`) i `FetchToken` trzymają kopię grupy innego hosta w
+`sync-charts/<grupa>` w katalogu danych instancji, przez nowe funkcje
+rdzenia `sc_chart_copy_start/poll/close` (wątek rdzenia), i dodają jej
+katalogi do bazy map przez `UpdateChartDBInplace` (`AddChartDirectory` i
+`ForceChartDBUpdate` działają tylko przy otwartym oknie opcji). Kopie nie są
+udostępniane dalej. Kopia w rdzeniu nie ufa drugiemu hostowi: ścieżki muszą
+zostać w katalogu kopii, katalog z cudzymi plikami jest odrzucany (dotyczy
+też `[[charts]]` w demonie), odpowiedzi mają limit rozmiaru i czasu, kopię
+można zatrzymać. Co sprawdzono: opisy w tych PR-ach (macOS, pliki testowe).
+Nie zrobione: próba z prawdziwymi mapami i rysowanie z kopii, więcej niż
+jeden host i jedna grupa, usuwanie z listy OpenCPN katalogów, których drugi
+host już nie udostępnia, aktualizacja bazy map poza głównym wątkiem, wspólne
+grupy map (niżej). Pierwotny zarys etapu:
 
 - wspólne grupy map: manifest grupy (lista plików, rozmiary, skróty) jest
   zwykłym zsynchronizowanym obiektem; jedna grupa może być oznaczona jako
